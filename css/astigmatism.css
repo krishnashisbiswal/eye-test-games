@@ -1,0 +1,119 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f7f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #fff;
+  width: 420px;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 8px;
+}
+
+.instruction {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+/* ===== ASTIGMATISM CHART ===== */
+
+.astigmatism-chart {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  margin: 20px auto;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.astigmatism-chart span {
+  position: absolute;
+  width: 2px;
+  height: 130px;
+  background: #000;
+  top: 0;
+  left: 50%;
+  transform-origin: bottom center;
+  transform: rotate(calc(var(--i) * 15deg));
+}
+
+.center-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #000;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ===== BUTTONS ===== */
+
+.actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 0 8px;
+}
+
+.primary {
+  background: #000;
+  color: #fff;
+}
+
+.secondary {
+  background: #e0e0e0;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.disclaimer {
+  font-size: 15px;
+  color: #777;
+  margin-top: 20px;
+}
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .astigmatism-chart {
+    width: 220px;
+    height: 220px;
+  }
+}
+.astigmatism-chart span {
+  height: 110px;
+}
+.astigmatism-chart {
+  width: 220px;
+  height: 220px;
+}
+.astigmatism-chart .center-dot {
+  width: 8px;
+  height: 8px;
+}

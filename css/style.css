@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  text-align: center;
+  padding: 30px;
+}
+
+h1, h2 {
+  color: #222;
+}
+
+.menu a {
+  display: block;
+  margin: 15px auto;
+  padding: 12px;
+  width: 240px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.letter {
+  font-size: 80px;
+  font-weight: bold;
+  margin: 40px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: red;
+  position: absolute;
+  border-radius: 50%;
+}

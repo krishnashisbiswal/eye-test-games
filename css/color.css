@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  background: #eef2f5;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 520px;
+  background: #fff;
+  padding: 36px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.instruction {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.plate {
+  margin: 20px 0;
+}
+
+.plate img {
+  width: 260px;
+  max-width: 100%;
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.option-btn {
+  padding: 12px 18px;
+  min-width: 90px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 2px solid #cfd6dd;
+  background: #fff;
+  cursor: pointer;
+}
+
+.option-btn:hover {
+  border-color: #000;
+}
+
+.primary-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  min-width: 160px;
+}
+
+.footer {
+  font-size: 11px;
+  color: #777;
+  margin-top: 20px;
+}
+.option-btn.correct {
+  background: #00ff15;
+  color: #2e7d32;
+}
+
+.option-btn.wrong {
+  background: #ff1900;
+  color: #c62828;
+}
+
+.result-line {
+  padding: 15px 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  font-size: 17px;
+}
+/* ===== RESULT COLOR CODING ===== */
+.result-line.correct {
+  color: #2e7d32;        /* medical green */
+  font-weight: 600;
+}
+
+.result-line.wrong {
+  color: #c62828;        /* clinical red */
+  font-weight: 600;
+}
+
+.result-line:hover {
+  background: #f5f7f9;
+}

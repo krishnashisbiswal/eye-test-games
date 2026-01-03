@@ -1,0 +1,194 @@
+body{
+  margin:0;
+  background:#eef2f5;
+  font-family:Arial,sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.container{
+  width:560px;
+  background:#fff;
+  padding:36px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.12);
+  text-align:center;
+}
+
+h2{margin-top:0}
+
+.instructions{
+  font-size:15px;
+  color:#444;
+  margin-bottom:24px;
+}
+
+.primary{
+  padding:12px 20px;
+  border:none;
+  border-radius:8px;
+  background:#000;
+  color:#fff;
+  font-size:14px;
+  cursor:pointer;
+}
+
+.test-area{
+  position:relative;
+  height:340px;
+}
+
+.optotype{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+}
+
+/* LANDOLT C */
+#landolt{
+  width:26px;
+  height:26px;
+  border-radius:50%;
+  position:relative;
+  border:5px solid #000;
+}
+
+#landolt::after{
+  content:"";
+  position:absolute;
+  width:var(--gap);
+  height:var(--gap);
+  background:#fff;
+  top:50%;
+  left:100%;
+  transform:translate(-50%,-50%);
+}
+
+/* DIRECTION PAD */
+.pad{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:240px;
+  height:240px;
+  transform:translate(-50%,-50%);
+}
+
+.pad button{
+  position:absolute;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  border:none;
+  background:#000;
+  color:#fff;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.up{top:0;left:50%;transform:translateX(-50%)}
+.up-right{top:18px;right:18px}
+.right{top:50%;right:0;transform:translateY(-50%)}
+.down-right{bottom:18px;right:18px}
+.down{bottom:0;left:50%;transform:translateX(-50%)}
+.down-left{bottom:18px;left:18px}
+.left{top:50%;left:0;transform:translateY(-50%)}
+.up-left{top:18px;left:18px}
+
+.status{
+  margin-top:18px;
+  font-size:14px;
+  color:#555;
+}
+
+.note{
+  font-size:11px;
+  color:#777;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 20px 0;
+}
+
+.eye-col {
+  background: #fafafa;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.round {
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.round.ok {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.round.bad {
+  background: #fdecea;
+  color: #c62828;
+}
+
+.review-card {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.review-card.ok {
+  background: #e8f5e9;
+}
+
+.review-card.bad {
+  background: #fdecea;
+}
+
+.dir.correct {
+  background:#00ff15;
+  color:#2e7d32;
+}
+
+.dir.wrong {
+  background:#ff1900;
+  color:#c62828;
+}
+
+.result-columns {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+}
+
+.round-line {
+  padding:15px 10px;
+  cursor:pointer;
+  font-size:15px;
+  border-bottom:1px solid #eee;
+}
+
+/* ===== RESULT COLOR CODING ===== */
+
+.round-line.correct {
+  color: #2e7d32;        /* medical green */
+  font-weight: 600;
+}
+
+.round-line.wrong {
+  color: #c62828;        /* clinical red */
+  font-weight: 600;
+}
+
+.round-line:hover {
+  background: #f5f7f9;
+}
