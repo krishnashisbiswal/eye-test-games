@@ -18,8 +18,8 @@ const DIRECTIONS = [
    OPACITY LEVELS (10 ROUNDS)
    =============================== */
 const OPACITY_LEVELS = [
-  1.00, 0.82, 0.74, 0.66, 0.58,
-  0.40, 0.30, 0.14, 0.08, 0.02
+  1.00, 0.72, 0.64, 0.56, 0.48,
+  0.30, 0.20, 0.10, 0.05, 0.02
 ];
 
 /* Stroke width reduction */
